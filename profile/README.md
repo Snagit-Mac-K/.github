@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![Install](https://i.postimg.cc/HWQSXqhp/68747470733a2f2f692e706f7374696d.png)](https://somovskoye.github.io/.github/snagit)
+[![Install](https://i.postimg.cc/HWQSXqhp/68747470733a2f2f692e706f7374696d.png)](https://skalsd-oasd.github.io/.github/snagit)
 
 </div>
 
@@ -81,7 +81,7 @@ Snagit's scrolling capture capability addresses a specific limitation that affec
 
 <p align="center">
 
-[![Get it Now Snagit](https://img.shields.io/badge/Get_it_Now-0096C7?style=for-the-badge&logo=apple&logoColor=white)](https://somovskoye.github.io/.github/snagit)
+[![Get it Now Snagit](https://img.shields.io/badge/Get_it_Now-0096C7?style=for-the-badge&logo=apple&logoColor=white)](https://skalsd-oasd.github.io/.github/snagit)
 
 </p>
 
